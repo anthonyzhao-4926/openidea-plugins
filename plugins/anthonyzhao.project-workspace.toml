@@ -1,6 +1,6 @@
 repository = "https://github.com/anthonyzhao-4926/openidea_project_workspace"
 
 [[versions]]
-version = "0.1.6"
-package = "https://github.com/anthonyzhao-4926/openidea_project_workspace/releases/download/v0.1.6/anthonyzhao.project-workspace-0.1.6.oiplugin"
-sha256 = "47f483afc0445e0b543143d8e133a39913687d67f4f33317e533a42a102df872"
+version = "0.1.7"
+package = "https://github.com/anthonyzhao-4926/openidea_project_workspace/releases/download/v0.1.7/anthonyzhao.project-workspace-0.1.7.oiplugin"
+sha256 = "37741000528f680b023bd191709e6f4fa8505f6c36088a13b23bf28c1eefd1e7"
